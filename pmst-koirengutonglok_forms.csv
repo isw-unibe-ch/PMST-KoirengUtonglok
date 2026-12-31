@@ -1,0 +1,234 @@
+form_id,lexeme,cell,source_form,orth_form,analysed_orth_form,phon_form,analysed_phon_form,variants_tag,paradigm_tag,source,page,language_id
+koirengutonglok001,no_stem,1.sg,kei,kei,kei,k e i,k e i,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok002,no_stem,1.pl.excl,keini,keini,kei+ni,k e i n i,k e i + n i,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok003,no_stem,1.pl.incl,eini,eini,ei+ni,e i n i,e i + n i,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok004,no_stem,2.sg,nang,nang,nang,n a ŋ,n a ŋ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok005,no_stem,2.pl,nangni,nangni,nang+ni,n a ŋ n i,n a ŋ + n i,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok006,no_stem,3.sg,ama,ama,ama,a m a,a m a,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok007,no_stem,3.pl,anmani,anmani,anma+ni,a n m a n i,a n m a + n i,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok008,che,1.sg.fut.aff,cheng-ki-te,Σng-ki-te,Σ+ng+ki+te,Σ ŋ k i t e,Σ + ŋ + k i + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok009,che,1.sg.fut.aff,che-sik-kini,Σ-sik-kini,Σ+sik+ki+ni,Σ s i k k i n i,Σ + s i k + k i + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok010,che,1.pl.excl.fut.aff,cheng-kin-te,Σng-kin-te,Σ+ng+ki+n+te,Σ ŋ k i n t e,Σ + ŋ + k i + n + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok011,che,1.pl.excl.fut.aff,che-sik-kinni,Σ-sik-kinni,Σ+sik+ki+n+ni,Σ s i k k i n n i,Σ + s i k + k i + n + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok012,che,1.pl.incl.fut.aff,cheng-ni-te,Σng-ni-te,Σ+ng+ni+te,Σ ŋ n i t e,Σ + ŋ + n i + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok013,che,1.pl.incl.fut.aff,che-sik-nini,Σ-sik-nini,Σ+sik+ni+ni,Σ s i k n i n i,Σ + s i k + n i + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok014,mu,1.sg.2.sg.fut.aff,ni-mung-ki-te,ni-Σng-ki-te,ni+Σ+ng+ki+te,n i Σ ŋ k i t e,n i + Σ + ŋ + k i + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok015,mu,1.sg.2.sg.fut.aff,ni-mu-sik-kini,ni-Σ-sik-kini,ni+Σ+sik+ki+ni,n i Σ s i k k i n i,n i + Σ + s i k + k i + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok016,mu,1.sg.2.pl.fut.aff,ni-mung-ki-te,ni-Σng-ki-te,ni+Σ+ng+ki+te,n i Σ ŋ k i t e,n i + Σ + ŋ + k i + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok017,mu,1.sg.2.pl.fut.aff,ni-mu-sik-kini,ni-Σ-sik-kini,ni+Σ+sik+ki+ni,n i Σ s i k k i n i,n i + Σ + s i k + k i + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok018,mu,1.pl.excl.2.sg.fut.aff,ni-mung-kin-te,ni-Σng-kin-te,ni+Σ+ng+ki+n+te,n i Σ ŋ k i n t e,n i + Σ + ŋ + k i + n + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok019,mu,1.pl.excl.2.sg.fut.aff,ni-mu-sik-kinni,ni-Σ-sik-kinni,ni+Σ+sik+ki+n+ni,n i Σ s i k k i n n i,n i + Σ + s i k + k i + n + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok020,mu,1.pl.excl.2.pl.fut.aff,ni-mung-kin-te,ni-Σng-kin-te,ni+Σ+ng+ki+n+te,n i Σ ŋ k i n t e,n i + Σ + ŋ + k i + n + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok021,mu,1.pl.excl.2.pl.fut.aff,ni-mu-sik-kinni,ni-Σ-sik-kinni,ni+Σ+sik+ki+n+ni,n i Σ s i k k i n n i,n i + Σ + s i k + k i + n + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok022,mu,1.sg.3.sg.fut.aff,mung-ki-te,Σng-ki-te,Σ+ng+ki+te,Σ ŋ k i t e,Σ + ŋ + k i + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok023,mu,1.sg.3.sg.fut.aff,mu-sik-kini,Σ-sik-kini,Σ+sik+ki+ni,Σ s i k k i n i,Σ + s i k + k i + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok024,mu,1.sg.3.pl.fut.aff,mung-ki-te,Σng-ki-te,Σ+ng+ki+te,Σ ŋ k i t e,Σ + ŋ + k i + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok025,mu,1.sg.3.pl.fut.aff,mu-sik-kini,Σ-sik-kini,Σ+sik+ki+ni,Σ s i k k i n i,Σ + s i k + k i + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok026,mu,1.pl.excl.3.sg.fut.aff,mung-kin-te,Σng-kin-te,Σ+ng+ki+n+te,Σ ŋ k i n t e,Σ + ŋ + k i + n + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok027,mu,1.pl.excl.3.sg.fut.aff,mu-sik-kinni,Σ-sik-kinni,Σ+sik+ki+n+ni,Σ s i k k i n n i,Σ + s i k + k i + n + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok028,mu,1.pl.incl.3.sg.fut.aff,mung-ni-te,Σng-ni-te,Σ+ng+ni+te,Σ ŋ n i t e,Σ + ŋ + n i + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok029,mu,1.pl.incl.3.sg.fut.aff,mu-sik-nini,Σ-sik-nini,Σ+sik+ni+ni,Σ s i k n i n i,Σ + s i k + n i + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok030,mu,1.pl.excl.3.pl.fut.aff,mung-kin-te,Σng-kin-te,Σ+ng+ki+n+te,Σ ŋ k i n t e,Σ + ŋ + k i + n + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok031,mu,1.pl.excl.3.pl.fut.aff,mu-sik-kinni,Σ-sik-kinni,Σ+sik+ki+n+ni,Σ s i k k i n n i,Σ + s i k + k i + n + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok032,mu,1.pl.incl.3.pl.fut.aff,mung-ni-te,Σng-ni-te,Σ+ng+ni+te,Σ ŋ n i t e,Σ + ŋ + n i + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok033,mu,1.pl.incl.3.pl.fut.aff,mu-sik-nini,Σ-sik-nini,Σ+sik+ni+ni,Σ s i k n i n i,Σ + s i k + n i + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok034,che,2.sg.fut.aff,cheng-ni-te,Σng-ni-te,Σ+ng+ni+te,Σ ŋ n i t e,Σ + ŋ + n i + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok035,che,2.sg.fut.aff,che-sik-nini,Σ-sik-nini,Σ+sik+ni+ni,Σ s i k n i n i,Σ + s i k + n i + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok036,che,2.pl.fut.aff,cheng-nin-te,Σng-nin-te,Σ+ng+ni+n+te,Σ ŋ n i n t e,Σ + ŋ + n i + n + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok037,che,2.pl.fut.aff,che-sik-ninni,Σ-sik-ninni,Σ+sik+ni+n+ni,Σ s i k n i n n i,Σ + s i k + n i + n + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok038,mu,2.sg.1.sg.fut.aff,ni-mung-ni-te,ni-Σng-ni-te,ni+Σ+ng+ni+te,n i Σ ŋ n i t e,n i + Σ + ŋ + n i + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok039,mu,2.sg.1.sg.fut.aff,ni-mu-sik-nini,ni-Σ-sik-nini,ni+Σ+sik+ni+ni,n i Σ s i k n i n i,n i + Σ + s i k + n i + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok040,mu,2.sg.1.pl.excl.fut.aff,ni-mung-ni-te,ni-Σng-ni-te,ni+Σ+ng+ni+te,n i Σ ŋ n i t e,n i + Σ + ŋ + n i + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok041,mu,2.sg.1.pl.excl.fut.aff,ni-mu-sik-nini,ni-Σ-sik-nini,ni+Σ+sik+ni+ni,n i Σ s i k n i n i,n i + Σ + s i k + n i + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok042,mu,2.pl.1.sg.fut.aff,ni-mung-nin-te,ni-Σng-nin-te,ni+Σ+ng+ni+n+te,n i Σ ŋ n i n t e,n i + Σ + ŋ + n i + n + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok043,mu,2.pl.1.sg.fut.aff,ni-mu-sik-ninni,ni-Σ-sik-ninni,ni+Σ+sik+ni+n+ni,n i Σ s i k n i n n i,n i + Σ + s i k + n i + n + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok044,mu,2.pl.1.pl.excl.fut.aff,ni-mung-nin-te,ni-Σng-nin-te,ni+Σ+ng+ni+n+te,n i Σ ŋ n i n t e,n i + Σ + ŋ + n i + n + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok045,mu,2.pl.1.pl.excl.fut.aff,ni-mu-sik-ninni,ni-Σ-sik-ninni,ni+Σ+sik+ni+n+ni,n i Σ s i k n i n n i,n i + Σ + s i k + n i + n + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok046,mu,2.sg.3.sg.fut.aff,mung-ni-te,Σng-ni-te,Σ+ng+ni+te,Σ ŋ n i t e,Σ + ŋ + n i + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok047,mu,2.sg.3.sg.fut.aff,mu-sik-nini,Σ-sik-nini,Σ+sik+ni+ni,Σ s i k n i n i,Σ + s i k + n i + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok048,mu,2.sg.3.pl.fut.aff,mung-ni-te,Σng-ni-te,Σ+ng+ni+te,Σ ŋ n i t e,Σ + ŋ + n i + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok049,mu,2.sg.3.pl.fut.aff,mu-sik-nini,Σ-sik-nini,Σ+sik+ni+ni,Σ s i k n i n i,Σ + s i k + n i + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok050,mu,2.pl.3.sg.fut.aff,mung-nin-te,Σng-nin-te,Σ+ng+ni+n+te,Σ ŋ n i n t e,Σ + ŋ + n i + n + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok051,mu,2.pl.3.sg.fut.aff,mu-sik-ninni,Σ-sik-ninni,Σ+sik+ni+n+ni,Σ s i k n i n n i,Σ + s i k + n i + n + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok052,mu,2.pl.3.pl.fut.aff,mung-nin-te,Σng-nin-te,Σ+ng+ni+n+te,Σ ŋ n i n t e,Σ + ŋ + n i + n + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok053,mu,2.pl.3.pl.fut.aff,mu-sik-ninni,Σ-sik-ninni,Σ+sik+ni+n+ni,Σ s i k n i n n i,Σ + s i k + n i + n + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok054,che,3.sg.fut.aff,cheng-a-te,Σng-a-te,Σ+ng+a+te,Σ ŋ a t e,Σ + ŋ + a + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok055,che,3.sg.fut.aff,che-sik-ani,Σ-sik-ani,Σ+sik+a+ni,Σ s i k a n i,Σ + s i k + a + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok056,che,3.pl.fut.aff,cheng-an-te,Σng-an-te,Σ+ng+a+n+te,Σ ŋ a n t e,Σ + ŋ + a + n + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok057,che,3.pl.fut.aff,che-sik-anni,Σ-sik-anni,Σ+sik+a+n+ni,Σ s i k a n n i,Σ + s i k + a + n + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok058,mu,3.sg.1.sg.fut.aff,ni-mung-a-te,ni-Σng-a-te,ni+Σ+ng+a+te,n i Σ ŋ a t e,n i + Σ + ŋ + a + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok059,mu,3.sg.1.sg.fut.aff,ni-mu-sik-ani,ni-Σ-sik-ani,ni+Σ+sik+a+ni,n i Σ s i k a n i,n i + Σ + s i k + a + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok060,mu,3.sg.1.pl.excl.fut.aff,ni-mung-a-te,ni-Σng-a-te,ni+Σ+ng+a+te,n i Σ ŋ a t e,n i + Σ + ŋ + a + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok061,mu,3.sg.1.pl.excl.fut.aff,ni-mu-sik-ani,ni-Σ-sik-ani,ni+Σ+sik+a+ni,n i Σ s i k a n i,n i + Σ + s i k + a + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok062,mu,3.sg.1.pl.incl.fut.aff,ni-mung-a-te,ni-Σng-a-te,ni+Σ+ng+a+te,n i Σ ŋ a t e,n i + Σ + ŋ + a + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok063,mu,3.sg.1.pl.incl.fut.aff,ni-mu-sik-ani,ni-Σ-sik-ani,ni+Σ+sik+a+ni,n i Σ s i k a n i,n i + Σ + s i k + a + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok064,mu,3.pl.1.sg.fut.aff,ni-mung-an-te,ni-Σng-an-te,ni+Σ+ng+a+n+te,n i Σ ŋ a n t e,n i + Σ + ŋ + a + n + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok065,mu,3.pl.1.sg.fut.aff,ni-mu-sik-anni,ni-Σ-sik-anni,ni+Σ+sik+a+n+ni,n i Σ s i k a n n i,n i + Σ + s i k + a + n + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok066,mu,3.pl.1.pl.excl.fut.aff,ni-mung-an-te,ni-Σng-an-te,ni+Σ+ng+a+n+te,n i Σ ŋ a n t e,n i + Σ + ŋ + a + n + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok067,mu,3.pl.1.pl.excl.fut.aff,ni-mu-sik-anni,ni-Σ-sik-anni,ni+Σ+sik+a+n+ni,n i Σ s i k a n n i,n i + Σ + s i k + a + n + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok068,mu,3.pl.1.pl.incl.fut.aff,ni-mung-an-te,ni-Σng-an-te,ni+Σ+ng+a+n+te,n i Σ ŋ a n t e,n i + Σ + ŋ + a + n + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok069,mu,3.pl.1.pl.incl.fut.aff,ni-mu-sik-anni,ni-Σ-sik-anni,ni+Σ+sik+a+n+ni,n i Σ s i k a n n i,n i + Σ + s i k + a + n + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok070,mu,3.sg.2.sg.fut.aff,ni-mung-a-te,ni-Σng-a-te,ni+Σ+ng+a+te,n i Σ ŋ a t e,n i + Σ + ŋ + a + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok071,mu,3.sg.2.sg.fut.aff,ni-mu-sik-ani,ni-Σ-sik-ani,ni+Σ+sik+a+ni,n i Σ s i k a n i,n i + Σ + s i k + a + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok072,mu,3.sg.2.pl.fut.aff,ni-mung-a-te,ni-Σng-a-te,ni+Σ+ng+a+te,n i Σ ŋ a t e,n i + Σ + ŋ + a + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok073,mu,3.sg.2.pl.fut.aff,ni-mu-sik-ani,ni-Σ-sik-ani,ni+Σ+sik+a+ni,n i Σ s i k a n i,n i + Σ + s i k + a + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok074,mu,3.pl.2.sg.fut.aff,ni-mung-an-te,ni-Σng-an-te,ni+Σ+ng+a+n+te,n i Σ ŋ a n t e,n i + Σ + ŋ + a + n + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok075,mu,3.pl.2.sg.fut.aff,ni-mu-sik-anni,ni-Σ-sik-anni,ni+Σ+sik+a+n+ni,n i Σ s i k a n n i,n i + Σ + s i k + a + n + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok076,mu,3.pl.2.pl.fut.aff,ni-mung-an-te,ni-Σng-an-te,ni+Σ+ng+a+n+te,n i Σ ŋ a n t e,n i + Σ + ŋ + a + n + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok077,mu,3.pl.2.pl.fut.aff,ni-mu-sik-anni,ni-Σ-sik-anni,ni+Σ+sik+a+n+ni,n i Σ s i k a n n i,n i + Σ + s i k + a + n + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok078,mu,3.sg.3.sg.fut.aff,mung-a-te,Σng-a-te,Σ+ng+a+te,Σ ŋ a t e,Σ + ŋ + a + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok079,mu,3.sg.3.sg.fut.aff,mu-sik-ani,Σ-sik-ani,Σ+sik+a+ni,Σ s i k a n i,Σ + s i k + a + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok080,mu,3.sg.3.pl.fut.aff,mung-a-te,Σng-a-te,Σ+ng+a+te,Σ ŋ a t e,Σ + ŋ + a + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok081,mu,3.sg.3.pl.fut.aff,mu-sik-ani,Σ-sik-ani,Σ+sik+a+ni,Σ s i k a n i,Σ + s i k + a + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok082,mu,3.pl.3.sg.fut.aff,mung-an-te,Σng-an-te,Σ+ng+a+n+te,Σ ŋ a n t e,Σ + ŋ + a + n + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok083,mu,3.pl.3.sg.fut.aff,mu-sik-anni,Σ-sik-anni,Σ+sik+a+n+ni,Σ s i k a n n i,Σ + s i k + a + n + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok084,mu,3.pl.3.pl.fut.aff,mung-an-te,Σng-an-te,Σ+ng+a+n+te,Σ ŋ a n t e,Σ + ŋ + a + n + t e,unspecified,uncertain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok085,mu,3.pl.3.pl.fut.aff,mu-sik-anni,Σ-sik-anni,Σ+sik+a+n+ni,Σ s i k a n n i,Σ + s i k + a + n + n i,unspecified,certain_fut,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok086,che,1.sg.fut.neg,che-no-ning,Σ-no-ning,Σ+no+ni+ng,Σ n o n i ŋ,Σ + n o + n i + ŋ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok087,che,1.pl.excl.fut.neg,che-no-ni-ung,Σ-no-ni-ung,Σ+no+ni+u+ng,Σ n o n i u ŋ,Σ + n o + n i + u + ŋ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok088,che,1.pl.incl.fut.neg,che-no-ma-ni,Σ-no-ma-ni,Σ+no+ma+ni,Σ n o m a n i,Σ + n o + m a + n i,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok089,mu,1.sg.2.sg.fut.neg,ni-mu-no-ning,ni-Σ-no-ning,ni+Σ+no+ni+ng,n i Σ n o n i ŋ,n i + Σ + n o + n i + ŋ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok090,mu,1.sg.2.pl.fut.neg,ni-mu-no-ning,ni-Σ-no-ning,ni+Σ+no+ni+ng,n i Σ n o n i ŋ,n i + Σ + n o + n i + ŋ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok091,mu,1.sg.3.pl.fut.neg,mu-no-ning,Σ-no-ning,Σ+no+ni+ng,Σ n o n i ŋ,Σ + n o + n i + ŋ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok092,mu,1.pl.excl.2.sg.fut.neg,ni-mu-no-ni-ung,ni-Σ-no-ni-ung,ni+Σ+no+ni+u+ng,n i Σ n o n i u ŋ,n i + Σ + n o + n i + u + ŋ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok093,mu,1.pl.excl.2.pl.fut.neg,ni-mu-no-ni-ung,ni-Σ-no-ni-ung,ni+Σ+no+ni+u+ng,n i Σ n o n i u ŋ,n i + Σ + n o + n i + u + ŋ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok094,mu,1.sg.3.sg.fut.neg,mu-no-ning,Σ-no-ning,Σ+no+ni+ng,Σ n o n i ŋ,Σ + n o + n i + ŋ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok095,mu,1.pl.excl.3.sg.fut.neg,mu-no-ni-ung,Σ-no-ni-ung,Σ+no+ni+u+ng,Σ n o n i u ŋ,Σ + n o + n i + u + ŋ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok096,mu,1.pl.incl.3.sg.fut.neg,mu-no-ma-ni,Σ-no-ma-ni,Σ+no+ma+ni,Σ n o m a n i,Σ + n o + m a + n i,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok097,mu,1.pl.excl.3.pl.fut.neg,mu-no-ni-ung,Σ-no-ni-ung,Σ+no+ni+u+ng,Σ n o n i u ŋ,Σ + n o + n i + u + ŋ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok098,mu,1.pl.incl.3.pl.fut.neg,mu-no-ma-ni,Σ-no-ma-ni,Σ+no+ma+ni,Σ n o m a n i,Σ + n o + m a + n i,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok099,che,2.sg.fut.neg,che-no-ti-ni,Σ-no-ti-ni,Σ+no+ti+ni,Σ n o t i n i,Σ + n o + t i + n i,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok100,che,2.pl.fut.neg,che-no-ti-ni-u,Σ-no-ti-ni-u,Σ+no+ti+ni+u,Σ n o t i n i u,Σ + n o + t i + n i + u,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok101,mu,2.sg.1.sg.fut.neg,ni-mu-no-ti-ni,ni-Σ-no-ti-ni,ni+Σ+no+ti+ni,n i Σ n o t i n i,n i + Σ + n o + t i + n i,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok102,mu,2.sg.1.pl.excl.fut.neg,ni-mu-no-ti-ni,ni-Σ-no-ti-ni,ni+Σ+no+ti+ni,n i Σ n o t i n i,n i + Σ + n o + t i + n i,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok103,mu,2.pl.1.sg.fut.neg,ni-mu-no-ti-ni-u,ni-Σ-no-ti-ni-u,ni+Σ+no+ti+ni+u,n i Σ n o t i n i u,n i + Σ + n o + t i + n i + u,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok104,mu,2.pl.1.pl.excl.fut.neg,ni-mu-no-ti-ni-u,ni-Σ-no-ti-ni-u,ni+Σ+no+ti+ni+u,n i Σ n o t i n i u,n i + Σ + n o + t i + n i + u,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok105,mu,2.sg.3.sg.fut.neg,mu-no-ti-ni,Σ-no-ti-ni,Σ+no+ti+ni,Σ n o t i n i,Σ + n o + t i + n i,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok106,mu,2.sg.3.pl.fut.neg,mu-no-ti-ni,Σ-no-ti-ni,Σ+no+ti+ni,Σ n o t i n i,Σ + n o + t i + n i,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok107,mu,2.pl.3.sg.fut.neg,ni-mu-no-ti-ni-u,ni-Σ-no-ti-ni-u,ni+Σ+no+ti+ni+u,n i Σ n o t i n i u,n i + Σ + n o + t i + n i + u,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok108,mu,2.pl.3.pl.fut.neg,ni-mu-no-ti-ni-u,ni-Σ-no-ti-ni-u,ni+Σ+no+ti+ni+u,n i Σ n o t i n i u,n i + Σ + n o + t i + n i + u,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok109,che,3.sg.fut.neg,che-no-ni,Σ-no-ni,Σ+no+ni,Σ n o n i,Σ + n o + n i,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok110,che,3.pl.fut.neg,che-no-ni-u,Σ-no-ni-u,Σ+no+ni+u,Σ n o n i u,Σ + n o + n i + u,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok111,mu,3.sg.1.sg.fut.neg,ni-mu-no-ni,ni-Σ-no-ni,ni+Σ+no+ni,n i Σ n o n i,n i + Σ + n o + n i,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok112,mu,3.sg.1.pl.excl.fut.neg,ni-mu-no-ni,ni-Σ-no-ni,ni+Σ+no+ni,n i Σ n o n i,n i + Σ + n o + n i,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok113,mu,3.sg.1.pl.incl.fut.neg,ni-mu-no-ni,ni-Σ-no-ni,ni+Σ+no+ni,n i Σ n o n i,n i + Σ + n o + n i,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok114,mu,3.pl.1.sg.fut.neg,ni-mu-no-ni-u,ni-Σ-no-ni-u,ni+Σ+no+ni+u,n i Σ n o n i u,n i + Σ + n o + n i + u,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok115,mu,3.pl.1.pl.excl.fut.neg,ni-mu-no-ni-u,ni-Σ-no-ni-u,ni+Σ+no+ni+u,n i Σ n o n i u,n i + Σ + n o + n i + u,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok116,mu,3.pl.1.pl.incl.fut.neg,ni-mu-no-ni-u,ni-Σ-no-ni-u,ni+Σ+no+ni+u,n i Σ n o n i u,n i + Σ + n o + n i + u,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok117,mu,3.sg.2.sg.fut.neg,ni-mu-no-ni,ni-Σ-no-ni,ni+Σ+no+ni,n i Σ n o n i,n i + Σ + n o + n i,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok118,mu,3.sg.2.pl.fut.neg,ni-mu-no-ni,ni-Σ-no-ni,ni+Σ+no+ni,n i Σ n o n i,n i + Σ + n o + n i,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok119,mu,3.pl.2.sg.fut.neg,ni-mu-no-ni-u,ni-Σ-no-ni-u,ni+Σ+no+ni+u,n i Σ n o n i u,n i + Σ + n o + n i + u,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok120,mu,3.pl.2.pl.fut.neg,ni-mu-no-ni-u,ni-Σ-no-ni-u,ni+Σ+no+ni+u,n i Σ n o n i u,n i + Σ + n o + n i + u,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok121,mu,3.sg.3.sg.fut.neg,mu-no-ni,Σ-no-ni,Σ+no+ni,Σ n o n i,Σ + n o + n i,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok122,mu,3.sg.3.pl.fut.neg,mu-no-ni,Σ-no-ni,Σ+no+ni,Σ n o n i,Σ + n o + n i,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok123,mu,3.pl.3.sg.fut.neg,mu-no-ni-u,Σ-no-ni-u,Σ+no+ni+u,Σ n o n i u,Σ + n o + n i + u,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok124,mu,3.pl.3.pl.fut.neg,mu-no-ni-u,Σ-no-ni-u,Σ+no+ni+u,Σ n o n i u,Σ + n o + n i + u,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok125,che,1.sg.nfut.aff,ki-che,ki-Σ,ki+Σ,k i Σ,k i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok126,che,1.pl.excl.nfut.aff,kin-che,kin-Σ,ki+n+Σ,k i n Σ,k i + n + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok127,che,1.pl.incl.nfut.aff,ni-che,ni-Σ,ni+Σ,n i Σ,n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok128,mu,1.sg.2.sg.nfut.aff,ki-ni-mu,ki-ni-Σ,ki+ni+Σ,k i n i Σ,k i + n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok129,mu,1.sg.2.pl.nfut.aff,ki-ni-mu,ki-ni-Σ,ki+ni+Σ,k i n i Σ,k i + n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok130,mu,1.pl.excl.2.sg.nfut.aff,kin-ni-mu,kin-ni-Σ,ki+n+ni+Σ,k i n n i Σ,k i + n + n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok131,mu,1.pl.excl.2.pl.nfut.aff,kin-ni-mu,kin-ni-Σ,ki+n+ni+Σ,k i n n i Σ,k i + n + n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok132,mu,1.sg.3.sg.nfut.aff,ki-mu,ki-Σ,ki+Σ,k i Σ,k i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok133,mu,1.sg.3.pl.nfut.aff,ki-mu,ki-Σ,ki+Σ,k i Σ,k i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok134,mu,1.pl.excl.3.sg.nfut.aff,kin-mu,kin-Σ,ki+n+Σ,k i n Σ,k i + n + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok135,mu,1.pl.incl.3.sg.nfut.aff,ni-mu,ni-Σ,ni+Σ,n i Σ,n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok136,mu,1.pl.excl.3.pl.nfut.aff,kin-mu,kin-Σ,ki+n+Σ,k i n Σ,k i + n + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok137,mu,1.pl.incl.3.pl.nfut.aff,ni-mu,ni-Σ,ni+Σ,n i Σ,n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok138,che,2.sg.nfut.aff,ni-che,ni-Σ,ni+Σ,n i Σ,n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok139,che,2.pl.nfut.aff,nin-che,nin-Σ,ni+n+Σ,n i n Σ,n i + n + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok140,mu,2.sg.1.sg.nfut.aff,ni-ni-mu,ni-ni-Σ,ni+ni+Σ,n i n i Σ,n i + n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok141,mu,2.sg.1.pl.excl.nfut.aff,ni-ni-mu,ni-ni-Σ,ni+ni+Σ,n i n i Σ,n i + n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok142,mu,2.pl.1.sg.nfut.aff,nin-ni-mu,nin-ni-Σ,ni+n+ni+Σ,n i n n i Σ,n i + n + n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok143,mu,2.pl.1.pl.excl.nfut.aff,nin-ni-mu,nin-ni-Σ,ni+n+ni+Σ,n i n n i Σ,n i + n + n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok144,mu,2.sg.3.sg.nfut.aff,ni-mu,ni-Σ,ni+Σ,n i Σ,n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok145,mu,2.sg.3.pl.nfut.aff,ni-mu,ni-Σ,ni+Σ,n i Σ,n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok146,mu,2.pl.3.sg.nfut.aff,nin-mu,nin-Σ,ni+n+Σ,n i n Σ,n i + n + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok147,mu,2.pl.3.pl.nfut.aff,nin-mu,nin-Σ,ni+n+Σ,n i n Σ,n i + n + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok148,che,3.sg.nfut.aff,a-che,a-Σ,a+Σ,a Σ,a + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok149,che,3.pl.nfut.aff,an-che,an-Σ,a+n+Σ,a n Σ,a + n + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok150,mu,3.sg.1.sg.nfut.aff,a-ni-mu,a-ni-Σ,a+ni+Σ,a n i Σ,a + n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok151,mu,3.sg.1.pl.excl.nfut.aff,a-ni-mu,a-ni-Σ,a+ni+Σ,a n i Σ,a + n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok152,mu,3.sg.1.pl.incl.nfut.aff,a-ni-mu,a-ni-Σ,a+ni+Σ,a n i Σ,a + n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok153,mu,3.pl.1.sg.nfut.aff,an-ni-mu,an-ni-Σ,a+n+ni+Σ,a n n i Σ,a + n + n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok154,mu,3.pl.1.pl.excl.nfut.aff,an-ni-mu,an-ni-Σ,a+n+ni+Σ,a n n i Σ,a + n + n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok155,mu,3.pl.1.pl.incl.nfut.aff,an-ni-mu,an-ni-Σ,a+n+ni+Σ,a n n i Σ,a + n + n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok156,mu,3.sg.2.sg.nfut.aff,a-ni-mu,a-ni-Σ,a+ni+Σ,a n i Σ,a + n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok157,mu,3.sg.2.pl.nfut.aff,a-ni-mu,a-ni-Σ,a+ni+Σ,a n i Σ,a + n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok158,mu,3.pl.2.sg.nfut.aff,an-ni-mu,an-ni-Σ,a+n+ni+Σ,a n n i Σ,a + n + n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok159,mu,3.pl.2.pl.nfut.aff,an-ni-mu,an-ni-Σ,a+n+ni+Σ,a n n i Σ,a + n + n i + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok160,mu,3.sg.3.sg.nfut.aff,a-mu,a-Σ,a+Σ,a Σ,a + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok161,mu,3.sg.3.pl.nfut.aff,a-mu,a-Σ,a+Σ,a Σ,a + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok162,mu,3.pl.3.sg.nfut.aff,an-mu,an-Σ,a+n+Σ,a n Σ,a + n + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok163,mu,3.pl.3.pl.nfut.aff,an-mu,an-Σ,a+n+Σ,a n Σ,a + n + Σ,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok164,che,1.sg.nfut.neg,che-mak-ing,Σ-mak-ing,Σ+mak+ing,Σ m a k i ŋ,Σ + m a k + i ŋ,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok165,che,1.sg.nfut.neg,che-ma-ing,Σ-ma-ing,Σ+ma+ing,Σ m a i ŋ,Σ + m a + i ŋ,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok166,che,1.pl.excl.nfut.neg,che-mak-ung,Σ-mak-ung,Σ+mak+u+ng,Σ m a k u ŋ,Σ + m a k + u + ŋ,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok167,che,1.pl.excl.nfut.neg,che-ma-ung,Σ-ma-ung,Σ+ma+u+ng,Σ m a u ŋ,Σ + m a + u + ŋ,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok168,che,1.pl.incl.nfut.neg,che-mak-sing,Σ-mak-sing,Σ+mak+sing,Σ m a k s i ŋ,Σ + m a k + s i ŋ,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok169,che,1.pl.incl.nfut.neg,che-ma-sing,Σ-ma-sing,Σ+ma+sing,Σ m a s i ŋ,Σ + m a + s i ŋ,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok170,mu,1.sg.2.sg.nfut.neg,ni-mu-mak-ing,ni-Σ-mak-ing,ni+Σ+mak+ing,n i Σ m a k i ŋ,n i + Σ + m a k + i ŋ,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok171,mu,1.sg.2.sg.nfut.neg,ni-mu-ma-ing,ni-Σ-ma-ing,ni+Σ+ma+ing,n i Σ m a i ŋ,n i + Σ + m a + i ŋ,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok172,mu,1.sg.2.pl.nfut.neg,ni-mu-mak-ing,ni-Σ-mak-ing,ni+Σ+mak+ing,n i Σ m a k i ŋ,n i + Σ + m a k + i ŋ,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok173,mu,1.sg.2.pl.nfut.neg,ni-mu-ma-ing,ni-Σ-ma-ing,ni+Σ+ma+ing,n i Σ m a i ŋ,n i + Σ + m a + i ŋ,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok174,mu,1.pl.excl.2.sg.nfut.neg,ni-mu-mak-ung,ni-Σ-mak-ung,ni+Σ+mak+u+ng,n i Σ m a k u ŋ,n i + Σ + m a k + u + ŋ,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok175,mu,1.pl.excl.2.sg.nfut.neg,ni-mu-ma-ung,ni-Σ-ma-ung,ni+Σ+ma+u+ng,n i Σ m a u ŋ,n i + Σ + m a + u + ŋ,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok176,mu,1.pl.excl.2.pl.nfut.neg,ni-mu-mak-ung,ni-Σ-mak-ung,ni+Σ+mak+u+ng,n i Σ m a k u ŋ,n i + Σ + m a k + u + ŋ,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok177,mu,1.pl.excl.2.pl.nfut.neg,ni-mu-ma-ung,ni-Σ-ma-ung,ni+Σ+ma+u+ng,n i Σ m a u ŋ,n i + Σ + m a + u + ŋ,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok178,mu,1.sg.3.sg.nfut.neg,mu-mak-ing,Σ-mak-ing,Σ+mak+ing,Σ m a k i ŋ,Σ + m a k + i ŋ,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok179,mu,1.sg.3.sg.nfut.neg,mu-ma-ing,Σ-ma-ing,Σ+ma+ing,Σ m a i ŋ,Σ + m a + i ŋ,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok180,mu,1.sg.3.pl.nfut.neg,mu-mak-ing,Σ-mak-ing,Σ+mak+ing,Σ m a k i ŋ,Σ + m a k + i ŋ,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok181,mu,1.sg.3.pl.nfut.neg,mu-ma-ing,Σ-ma-ing,Σ+ma+ing,Σ m a i ŋ,Σ + m a + i ŋ,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok182,mu,1.pl.excl.3.sg.nfut.neg,mu-mak-ung,Σ-mak-ung,Σ+mak+u+ng,Σ m a k u ŋ,Σ + m a k + u + ŋ,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok183,mu,1.pl.excl.3.sg.nfut.neg,mu-ma-ung,Σ-ma-ung,Σ+ma+u+ng,Σ m a u ŋ,Σ + m a + u + ŋ,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok184,mu,1.pl.incl.3.sg.nfut.neg,mu-mak-sing,Σ-mak-sing,Σ+mak+sing,Σ m a k s i ŋ,Σ + m a k + s i ŋ,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok185,mu,1.pl.incl.3.sg.nfut.neg,mu-ma-sing,Σ-ma-sing,Σ+ma+sing,Σ m a s i ŋ,Σ + m a + s i ŋ,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok186,mu,1.pl.excl.3.pl.nfut.neg,mu-ma-ung,Σ-ma-ung,Σ+ma+u+ng,Σ m a u ŋ,Σ + m a + u + ŋ,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok187,mu,1.pl.excl.3.pl.nfut.neg,mu-mak-ung,Σ-mak-ung,Σ+mak+u+ng,Σ m a k u ŋ,Σ + m a k + u + ŋ,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok188,mu,1.pl.incl.3.pl.nfut.neg,mu-mak-sing,Σ-mak-sing,Σ+mak+sing,Σ m a k s i ŋ,Σ + m a k + s i ŋ,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok189,mu,1.pl.incl.3.pl.nfut.neg,mu-ma-sing,Σ-ma-sing,Σ+ma+sing,Σ m a s i ŋ,Σ + m a + s i ŋ,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok190,che,2.sg.nfut.neg,che-mak-chi,Σ-mak-chi,Σ+mak+chi,Σ m a k tʃ i,Σ + m a k + tʃ i,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok191,che,2.sg.nfut.neg,che-ma-chi,Σ-ma-chi,Σ+ma+chi,Σ m a tʃ i,Σ + m a + tʃ i,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok192,che,2.pl.nfut.neg,che-mak-chi-u,Σ-mak-chi-u,Σ+mak+chi+u,Σ m a k tʃ i u,Σ + m a k + tʃ i + u,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok193,che,2.pl.nfut.neg,che-ma-chi-u,Σ-ma-chi-u,Σ+ma+chi+u,Σ m a tʃ i u,Σ + m a + tʃ i + u,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok194,mu,2.sg.1.sg.nfut.neg,ni-mu-mak-chi,ni-Σ-mak-chi,ni+Σ+mak+chi,n i Σ m a k tʃ i,n i + Σ + m a k + tʃ i,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok195,mu,2.sg.1.sg.nfut.neg,ni-mu-ma-chi,ni-Σ-ma-chi,ni+Σ+ma+chi,n i Σ m a tʃ i,n i + Σ + m a + tʃ i,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok196,mu,2.sg.1.pl.excl.nfut.neg,ni-mu-mak-chi,ni-Σ-mak-chi,ni+Σ+mak+chi,n i Σ m a k tʃ i,n i + Σ + m a k + tʃ i,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok197,mu,2.sg.1.pl.excl.nfut.neg,ni-mu-ma-chi,ni-Σ-ma-chi,ni+Σ+ma+chi,n i Σ m a tʃ i,n i + Σ + m a + tʃ i,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok198,mu,2.pl.1.sg.nfut.neg,ni-mu-mak-chi-u,ni-Σ-mak-chi-u,ni+Σ+mak+chi+u,n i Σ m a k tʃ i u,n i + Σ + m a k + tʃ i + u,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok199,mu,2.pl.1.sg.nfut.neg,ni-mu-ma-chi-u,ni-Σ-ma-chi-u,ni+Σ+ma+chi+u,n i Σ m a tʃ i u,n i + Σ + m a + tʃ i + u,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok200,mu,2.pl.1.pl.excl.nfut.neg,ni-mu-mak-chi-u,ni-Σ-mak-chi-u,ni+Σ+mak+chi+u,n i Σ m a k tʃ i u,n i + Σ + m a k + tʃ i + u,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok201,mu,2.pl.1.pl.excl.nfut.neg,ni-mu-ma-chi-u,ni-Σ-ma-chi-u,ni+Σ+ma+chi+u,n i Σ m a tʃ i u,n i + Σ + m a + tʃ i + u,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok202,mu,2.sg.3.sg.nfut.neg,mu-mak-chi,Σ-mak-chi,Σ+mak+chi,Σ m a k tʃ i,Σ + m a k + tʃ i,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok203,mu,2.sg.3.sg.nfut.neg,mu-ma-chi,Σ-ma-chi,Σ+ma+chi,Σ m a tʃ i,Σ + m a + tʃ i,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok204,mu,2.sg.3.pl.nfut.neg,mu-mak-chi,Σ-mak-chi,Σ+mak+chi,Σ m a k tʃ i,Σ + m a k + tʃ i,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok205,mu,2.sg.3.pl.nfut.neg,mu-ma-chi,Σ-ma-chi,Σ+ma+chi,Σ m a tʃ i,Σ + m a + tʃ i,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok206,mu,2.pl.3.sg.nfut.neg,mu-mak-chi-u,Σ-mak-chi-u,Σ+mak+chi+u,Σ m a k tʃ i u,Σ + m a k + tʃ i + u,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok207,mu,2.pl.3.sg.nfut.neg,mu-ma-chi-u,Σ-ma-chi-u,Σ+ma+chi+u,Σ m a tʃ i u,Σ + m a + tʃ i + u,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok208,mu,2.pl.3.pl.nfut.neg,mu-mak-chi-u,Σ-mak-chi-u,Σ+mak+chi+u,Σ m a k tʃ i u,Σ + m a k + tʃ i + u,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok209,mu,2.pl.3.pl.nfut.neg,mu-ma-chi-u,Σ-ma-chi-u,Σ+ma+chi+u,Σ m a tʃ i u,Σ + m a + tʃ i + u,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok210,che,3.sg.nfut.neg,che-mak,Σ-mak,Σ+mak,Σ m a k,Σ + m a k,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok211,che,3.pl.nfut.neg,che-mak-u,Σ-mak-u,Σ+mak+u,Σ m a k u,Σ + m a k + u,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok212,che,3.pl.nfut.neg,che-ma-u,Σ-ma-u,Σ+ma+u,Σ m a u,Σ + m a + u,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok213,mu,3.sg.1.sg.nfut.neg,ni-mu-mak,ni-Σ-mak,ni+Σ+mak,n i Σ m a k,n i + Σ + m a k,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok214,mu,3.sg.1.pl.excl.nfut.neg,ni-mu-mak,ni-Σ-mak,ni+Σ+mak,n i Σ m a k,n i + Σ + m a k,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok215,mu,3.sg.1.pl.incl.nfut.neg,ni-mu-mak,ni-Σ-mak,ni+Σ+mak,n i Σ m a k,n i + Σ + m a k,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok216,mu,3.pl.1.sg.nfut.neg,ni-mu-mak-u,ni-Σ-mak-u,ni+Σ+mak+u,n i Σ m a k u,n i + Σ + m a k + u,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok217,mu,3.pl.1.sg.nfut.neg,ni-mu-ma-u,ni-Σ-ma-u,ni+Σ+ma+u,n i Σ m a u,n i + Σ + m a + u,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok218,mu,3.pl.1.pl.excl.nfut.neg,ni-mu-mak-u,ni-Σ-mak-u,ni+Σ+mak+u,n i Σ m a k u,n i + Σ + m a k + u,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok219,mu,3.pl.1.pl.excl.nfut.neg,ni-mu-ma-u,ni-Σ-ma-u,ni+Σ+ma+u,n i Σ m a u,n i + Σ + m a + u,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok220,mu,3.pl.1.pl.incl.nfut.neg,ni-mu-mak-u,ni-Σ-mak-u,ni+Σ+mak+u,n i Σ m a k u,n i + Σ + m a k + u,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok221,mu,3.pl.1.pl.incl.nfut.neg,ni-mu-ma-u,ni-Σ-ma-u,ni+Σ+ma+u,n i Σ m a u,n i + Σ + m a + u,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok222,mu,3.sg.2.sg.nfut.neg,ni-mu-mak,ni-Σ-mak,ni+Σ+mak,n i Σ m a k,n i + Σ + m a k,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok223,mu,3.sg.2.pl.nfut.neg,ni-mu-mak,ni-Σ-mak,ni+Σ+mak,n i Σ m a k,n i + Σ + m a k,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok224,mu,3.pl.2.sg.nfut.neg,ni-mu-mak-u,ni-Σ-mak-u,ni+Σ+mak+u,n i Σ m a k u,n i + Σ + m a k + u,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok225,mu,3.pl.2.sg.nfut.neg,ni-mu-ma-u,ni-Σ-ma-u,ni+Σ+ma+u,n i Σ m a u,n i + Σ + m a + u,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok226,mu,3.pl.2.pl.nfut.neg,ni-mu-mak-u,ni-Σ-mak-u,ni+Σ+mak+u,n i Σ m a k u,n i + Σ + m a k + u,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok227,mu,3.pl.2.pl.nfut.neg,ni-mu-ma-u,ni-Σ-ma-u,ni+Σ+ma+u,n i Σ m a u,n i + Σ + m a + u,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok228,mu,3.sg.3.sg.nfut.neg,mu-mak,Σ-mak,Σ+mak,Σ m a k,Σ + m a k,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok229,mu,3.sg.3.pl.nfut.neg,mu-mak,Σ-mak,Σ+mak,Σ m a k,Σ + m a k,unspecified,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok230,mu,3.pl.3.sg.nfut.neg,mu-mak-u,Σ-mak-u,Σ+mak+u,Σ m a k u,Σ + m a k + u,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok231,mu,3.pl.3.sg.nfut.neg,mu-ma-u,Σ-ma-u,Σ+ma+u,Σ m a u,Σ + m a + u,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok232,mu,3.pl.3.pl.nfut.neg,mu-mak-u,Σ-mak-u,Σ+mak+u,Σ m a k u,Σ + m a k + u,formal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok
+koirengutonglok233,mu,3.pl.3.pl.nfut.neg,mu-ma-u,Σ-ma-u,Σ+ma+u,Σ m a u,Σ + m a + u,informal,,Kanshouwa2026UtonglokKoireng,nopage,koirengutonglok

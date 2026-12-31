@@ -1,0 +1,12 @@
+value_id,label,feature,unimorph,language_id
+excl,exclusive,clusivity,EXCL,koirengutonglok
+incl,inclusive,clusivity,INCL,koirengutonglok
+pl,plural,number,PL,koirengutonglok
+sg,singular,number,SG,koirengutonglok
+1,first person,person,1,koirengutonglok
+2,second person,person,2,koirengutonglok
+3,third person,person,3,koirengutonglok
+aff,affirmative,polarity,POS,koirengutonglok
+neg,negative,polarity,NEG,koirengutonglok
+fut,future,tense_aspect,FUT,koirengutonglok
+nfut,non-future,tense_aspect,,koirengutonglok
